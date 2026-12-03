@@ -1,8 +1,8 @@
 
-package com.example.customerservice.controller;
+package org.example.customerservice;
 
-import com.example.customerservice.model.Customer;
-import com.example.customerservice.repository.CustomerRepository;
+import org.example.customerservice.Customer;
+import org.example.customerservice.CustomerRepository;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

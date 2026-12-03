@@ -1,5 +1,5 @@
 
-package com.example.customerservice.model;
+package org.example.customerservice;
 
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;

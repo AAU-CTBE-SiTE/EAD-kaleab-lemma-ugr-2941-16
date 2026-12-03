@@ -1,5 +1,5 @@
 
-package com.example.orderservice.model;
+package org.example.orderservice;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;

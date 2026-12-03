@@ -1,8 +1,8 @@
 
-package com.example.productservice.controller;
+package org.example.productservice;
 
-import com.example.productservice.model.Product;
-import com.example.productservice.repository.ProductRepository;
+import org.example.productservice.Product;
+import org.example.productservice.ProductRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;

@@ -1,11 +1,11 @@
 
-package com.example.orderservice.service;
+package org.example.orderservice.service;
 
-import com.example.orderservice.dto.CreateOrderRequest;
-import com.example.orderservice.dto.CustomerResponse;
-import com.example.orderservice.dto.ProductResponse;
-import com.example.orderservice.model.Order;
-import com.example.orderservice.repository.OrderRepository;
+import org.example.orderservice.dto.CreateOrderRequest;
+import org.example.orderservice.dto.CustomerResponse;
+import org.example.orderservice.dto.ProductResponse;
+import org.example.orderservice.Order;
+import org.example.orderservice.OrderRepository;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;

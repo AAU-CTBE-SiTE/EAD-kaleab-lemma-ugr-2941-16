@@ -1,7 +1,7 @@
 
-package com.example.productservice.repository;
+package org.example.productservice;
 
-import com.example.productservice.model.Product;
+import org.example.productservice.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface ProductRepository extends JpaRepository<Product, Long> {

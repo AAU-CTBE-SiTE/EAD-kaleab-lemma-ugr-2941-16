@@ -1,5 +1,5 @@
 
-package com.example.productservice.model;
+package org.example.productservice;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

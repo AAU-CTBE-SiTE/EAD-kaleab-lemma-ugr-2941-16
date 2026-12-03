@@ -1,5 +1,5 @@
 
-package com.example.orderservice.dto;
+package org.example.orderservice.dto;
 
 import java.math.BigDecimal;
 

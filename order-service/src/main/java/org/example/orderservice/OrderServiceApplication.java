@@ -1,5 +1,5 @@
 
-package com.example.orderservice;
+package org.example.orderservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

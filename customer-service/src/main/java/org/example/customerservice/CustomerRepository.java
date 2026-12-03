@@ -1,7 +1,7 @@
 
-package com.example.customerservice.repository;
+package org.example.customerservice;
 
-import com.example.customerservice.model.Customer;
+import org.example.customerservice.Customer;
 import org.springframework.data.mongodb.repository.MongoRepository;
 
 public interface CustomerRepository

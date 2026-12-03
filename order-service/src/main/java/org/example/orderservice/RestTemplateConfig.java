@@ -1,5 +1,5 @@
 
-package com.example.orderservice.config;
+package org.example.orderservice;
 
 import org.springframework.cloud.client.loadbalancer.LoadBalanced;
 import org.springframework.context.annotation.Bean;
